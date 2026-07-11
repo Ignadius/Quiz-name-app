@@ -11,7 +11,7 @@ import { UserProvider } from "./components/UserContext";
 export default function App() {
   const questions = [
     {
-      question: "What's your favorite color?",
+      question: "What's your favourite colour?",
       options: ["Red 🔴", "Blue 🔵", "Green 🟢", "Yellow 🟡"],
     },
   ];
